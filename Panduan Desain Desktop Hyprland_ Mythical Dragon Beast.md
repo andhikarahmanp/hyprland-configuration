@@ -355,7 +355,7 @@ Buat atau edit file `~/.config/waybar/style.css` dan tempelkan konten berikut:
 * {
     border: none;
     border-radius: 0px;
-    font-family: "Noto Sans CJK JP", "Font Awesome 6 Free"; /* Modern font with icon support */
+    font-family: "Noto Sans CJK JP", "Font Awesome 6 Free"; /* Modern font with icon support (should be installed first) */
     font-size: 14px;
     min-height: 0;
 }
