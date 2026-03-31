@@ -1,0 +1,16 @@
+/* =============================================================================
+ * Rofi Configuration
+ * Theme: Mythical Dragon Beast (Purple/Blue/Neon Pink)
+ * ============================================================================= */
+
+configuration {
+    modi: "drun";
+    font: "Noto Sans CJK JP 12";
+    show-icons: true;
+    icon-theme: "Papirus"; /* Or any other icon theme you prefer */
+    display-drun: "Apps";
+    drun-display-format: "{icon} {name}";
+    sidebar-mode: false;
+}
+
+@theme "~/.config/rofi/theme.rasi"

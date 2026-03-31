@@ -1,0 +1,72 @@
+/* =============================================================================
+ * Waybar Style Configuration
+ * Theme: Mythical Dragon Beast (Purple/Blue/Neon Pink)
+ * ============================================================================= */
+
+@import "hyprland_colors.conf"; /* Import color palette */
+
+* {
+    border: none;
+    border-radius: 0px;
+    font-family: "Noto Sans CJK JP", "Font Awesome 6 Free"; /* Modern font with icon support */
+    font-size: 14px;
+    min-height: 0;
+}
+
+window#waybar {
+    background-color: $color6; /* Dark Grey background */
+    color: $color5; /* Light Grey/White text */
+}
+
+#workspaces button {
+    padding: 0 5px;
+    background-color: transparent;
+    color: $color7; /* Muted Grey for inactive workspaces */
+}
+
+#workspaces button.active {
+    color: $color3; /* Bright Purple for active workspace */
+}
+
+#workspaces button.urgent {
+    color: $color9; /* OrangeRed for urgent workspace */
+}
+
+#mode {
+    background-color: $color1; /* Deep Purple */
+    border-bottom: 3px solid $color3; /* Bright Purple border */
+}
+
+#clock, #battery, #cpu, #memory, #disk, #temperature, #backlight, #network, #pulseaudio, #custom-media, #custom-power, #custom-spotify, #tray, #mode, #idle_inhibitor, #mpd {
+    padding: 0 10px;
+    color: $color5; /* Light Grey/White text */
+}
+
+#window {
+    padding: 0 10px;
+    color: $color5; /* Light Grey/White text */
+}
+
+#pulseaudio {
+    background-color: $color0; /* Darkest Blue/Purple */
+}
+
+#network {
+    background-color: $color1; /* Deep Purple */
+}
+
+#cpu {
+    background-color: $color2; /* Medium Purple */
+}
+
+#memory {
+    background-color: $color3; /* Bright Purple */
+}
+
+#battery {
+    background-color: $color4; /* Pinkish Purple */
+}
+
+#tray {
+    background-color: $color0; /* Darkest Blue/Purple */
+}

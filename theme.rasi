@@ -1,0 +1,65 @@
+/* =============================================================================
+ * Rofi Theme Configuration
+ * Theme: Mythical Dragon Beast (Purple/Blue/Neon Pink)
+ * ============================================================================= */
+
+@import "../../hyprland_colors.conf"; /* Import color palette */
+
+* {
+    background-color: @color0;
+    text-color: @color5;
+}
+
+window {
+    background-color: @color0;
+    border: 2px;
+    border-color: @color3;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+inputbar {
+    children: [ prompt, entry ];
+    background-color: @color1;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+prompt {
+    text-color: @color4;
+    padding: 0 5px 0 0;
+}
+
+entry {
+    text-color: @color5;
+}
+
+listview {
+    background-color: @color0;
+    columns: 1;
+    lines: 8;
+    spacing: 5px;
+    cycle: true;
+    dynamic: true;
+    layout: vertical;
+}
+
+element {
+    background-color: @color0;
+    text-color: @color5;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+element selected {
+    background-color: @color2;
+    text-color: @color5;
+}
+
+element-icon {
+    size: 1em;
+}
+
+element-text {
+    vertical-align: 0.5;
+}
